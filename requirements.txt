@@ -1,0 +1,8 @@
+google-generativeai
+speechrecognition
+pyttsx3
+pywhatkit
+pyjokes
+psutil
+opencv-python
+pillow
